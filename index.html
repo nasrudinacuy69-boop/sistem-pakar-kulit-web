@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>SkinExpert | Sistem Pakar Kulit</title><link rel="stylesheet" href="css/style.css"></head>
+<body>
+<header><a class="brand" href="#">✦ Skin<span>Expert</span></a><small>PROYEK SISTEM PAKAR</small></header>
+<main>
+<section class="hero"><div><small class="eyebrow">SISTEM PAKAR BERBASIS ATURAN</small><h1>Kenali gejala kulit<br><em>dengan lebih terarah.</em></h1><p>Pilih gejala yang dialami. Sistem menelusuri basis pengetahuan dan menampilkan pola kemungkinan beserta alasan aturan yang aktif.</p><b>● Forward Chaining　 ● Edukasi　 ● Website</b></div><div class="art">✧<span>SKIN CHECK</span></div></section>
+<div class="warning"><b>ⓘ Penting untuk diketahui</b><br>Aplikasi ini hanya untuk pembelajaran dan skrining edukatif. Hasil bukan diagnosis medis, bukan saran pengobatan, dan tidak menggantikan pemeriksaan dokter.</div>
+<section class="layout"><div class="panel"><div class="heading"><div><small>LANGKAH 01</small><h2>Pilih gejala</h2><p>Centang semua gejala yang sesuai.</p></div><b id="count">0 dipilih</b></div><div id="symptoms" class="symptoms"></div><button id="analyze">Analisis gejala →</button><button id="reset" class="quiet">Reset</button><p id="hint">Pilih minimal satu gejala untuk memulai.</p></div>
+<aside class="panel dark"><small>METODE INFERENSI</small><div class="symbol">↗</div><h2>Forward<br>Chaining</h2><p>Penalaran maju dimulai dari fakta/gejala yang dipilih, lalu sistem memeriksa aturan IF–THEN untuk menemukan kesimpulan.</p><hr>FAKTA　 →　 ATURAN　 →　 HASIL</aside></section>
+<section id="results" class="panel results" hidden><div class="heading"><div><small>LANGKAH 02</small><h2>Hasil penelusuran</h2><p>Hasil pencocokan fakta dengan aturan sistem.</p></div><b id="ruleCount"></b></div><div id="output"></div></section>
+<section class="how"><h2>Cara kerja aplikasi</h2><div><b>01 · Pilih gejala</b><p>Masukkan fakta sesuai pilihan yang tersedia.</p></div><div><b>02 · Mesin inferensi</b><p>Sistem mencocokkan fakta dengan aturan IF–THEN.</p></div><div><b>03 · Baca penjelasan</b><p>Lihat aturan aktif dan alasan hasil ditampilkan.</p></div></section>
+</main><footer>SkinExpert · Proyek Sistem Pakar <span>Tujuan pembelajaran</span></footer>
+<script src="js/knowledge-base.js"></script><script src="js/inference-engine.js"></script><script src="js/app.js"></script></body></html>

@@ -1,0 +1,68 @@
+[
+  {
+    "no": 1,
+    "input": [
+      "G01",
+      "G03"
+    ],
+    "expected_rule": "R01"
+  },
+  {
+    "no": 2,
+    "input": [
+      "G04",
+      "G05",
+      "G06"
+    ],
+    "expected_rule": "R02"
+  },
+  {
+    "no": 3,
+    "input": [
+      "G04",
+      "G08",
+      "G09"
+    ],
+    "expected_rule": "R03"
+  },
+  {
+    "no": 4,
+    "input": [
+      "G04",
+      "G10",
+      "G11",
+      "G12"
+    ],
+    "expected_rule": "R04"
+  },
+  {
+    "no": 5,
+    "input": [
+      "G01"
+    ],
+    "expected_rule": null
+  },
+  {
+    "no": 6,
+    "input": [
+      "G04",
+      "G05"
+    ],
+    "expected_rule": null
+  },
+  {
+    "no": 7,
+    "input": [
+      "G04",
+      "G08",
+      "G09",
+      "G10"
+    ],
+    "expected_rule": "R03"
+  },
+  {
+    "no": 8,
+    "input": [],
+    "expected_rule": null
+  }
+]
