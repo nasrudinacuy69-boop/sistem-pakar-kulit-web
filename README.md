@@ -74,15 +74,3 @@ Ringkasan gejala umum merujuk pada:
 4. NHS — Acne: https://www.nhs.uk/conditions/acne/
 
 Aturan sistem disederhanakan untuk tujuan pembelajaran, bukan diagnosis/pengobatan.
-
-## 9. Deploy Gratis ke GitHub Pages
-1. Buat repository GitHub bernama `sistem-pakar-kulit-web`.
-2. Upload **seluruh isi folder ini** ke root repository (termasuk `index.html`, folder `css`, dan folder `js`).
-3. Atur repository menjadi **Public**.
-4. Buka **Settings → Pages**.
-5. Di **Build and deployment**, pilih **Deploy from a branch**.
-6. Pilih branch `main` dan folder `/(root)`, lalu klik **Save**.
-7. Tunggu proses deploy selesai. Link website akan muncul di halaman Pages, biasanya `https://USERNAME.github.io/sistem-pakar-kulit-web/`.
-8. Kirim link website ke dosen. Sertakan juga link repository agar source code dan README bisa diperiksa.
-
-Pastikan `index.html` berada langsung di root repository.
